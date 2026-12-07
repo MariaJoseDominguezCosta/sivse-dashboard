@@ -1,75 +1,41 @@
-# React + TypeScript + Vite
+# SIVSE Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Rehaciendo el frontend del SIVSE, el Sistema de Seguimiento de Egresados del TecNM Campus Comitán, como dashboard en React.
 
-Currently, two official plugins are available:
+Proyecto en construcción, parte de mi prueba de frontend.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías
 
-## React Compiler
+- Vite
+- React
+- TypeScript
+- Tailwind CSS v4
+- ESLint y Prettier
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Requisitos
 
-## Expanding the ESLint configuration
+Node.js 20 LTS o más.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Cómo correrlo
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+npm install
+npm run dev
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Abre http://localhost:5173
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Scripts
 
-```
+- npm run dev: corre el proyecto en desarrollo
+- npm run build: genera la versión para producción
+- npm run preview: vista previa de la versión construida
+- npm run lint: revisa el código con ESLint
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Estado
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Día 1: setup del proyecto con Vite + React + TypeScript + Tailwind.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Pendiente: migrar componentes de SIVSE, tabla de egresados con filtros, login, conexión a la API real, testing y despliegue en Vercel.
 
-```
+## Autora
+
+María José Domínguez Costa, Ingeniera en Software.
